@@ -1,1 +1,1 @@
-# tab_refresher
+# tab_refresher - Кросс-браузерное расширение для автоматического обновления вкладки через заданный интервал времени. Manifest V3, zero-dependency runtime.
