@@ -1,0 +1,40 @@
+{
+  "name": "tab_refresher",
+  "version": "1.2.0",
+  "description": "Кросс-браузерное расширение для автоматического обновления вкладок. Manifest V3.",
+  "private": true,
+  "scripts": {
+    "build":           "node tests/build.js",
+    "build:chromium":  "node tests/build.js chromium",
+    "build:firefox":   "node tests/build.js firefox",
+    "lint":            "eslint background.js content.js",
+    "lint:fix":        "eslint --fix background.js content.js",
+    "validate":        "node tests/validate-manifest.js",
+    "test:unit":       "node --test tests/background.test.js tests/content.test.js",
+    "test:e2e":        "npm run build:chromium && node --test --test-timeout=60000 tests/e2e.test.js",
+    "test":            "npm run test:unit",
+    "check":           "npm run lint && npm run validate && npm run test:unit"
+  },
+  "keywords": [
+    "chrome-extension",
+    "firefox-extension",
+    "edge-extension",
+    "opera-extension",
+    "yandex-extension",
+    "manifest-v3",
+    "tab-refresher",
+    "auto-reload",
+    "cross-browser"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "eslint": "^9.39.4",
+    "globals": "^17.5.0",
+    "puppeteer-core": "^24.41.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
